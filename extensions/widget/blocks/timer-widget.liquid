@@ -1,0 +1,16 @@
+<div id="countdown-timer-root"></div>
+
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.shop = "{{ shop.domain }}";
+</script>
+
+<script src="{{ 'widget-bundle.js' | asset_url }}"></script>
+
+{% schema %}
+{
+  "name": "Countdown Timer",   
+  "target": "section",
+  "settings": []
+}
+{% endschema %}

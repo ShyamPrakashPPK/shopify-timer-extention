@@ -1,0 +1,20 @@
+{
+    "name": "widget",
+    "version": "1.0.0",
+    "description": "Shopify countdown timer theme extension",
+    "main": "index.js",
+    "scripts": {
+      "build": "vite build"
+    },
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+      "@preact/preset-vite": "^2.10.2",
+      "typescript": "^5.9.2",
+      "vite": "^7.1.0"
+    },
+    "dependencies": {
+      "preact": "^10.19.6"
+    }
+  }
+  
